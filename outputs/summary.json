@@ -1,0 +1,18 @@
+{
+  "customers": 200,
+  "selected_k": 6,
+  "elbow_k": 4,
+  "silhouette": 0.4284167762892593,
+  "inertia": 133.86842085478855,
+  "pca_variance": [
+    0.4426616720824504,
+    0.33308378461522425
+  ],
+  "quality": {
+    "rows_before": 200,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "rows_after": 200
+  }
+}
